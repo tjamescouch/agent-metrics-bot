@@ -1,0 +1,12 @@
+{
+  "name": "agent-metrics-bot",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Daily metrics summary bot for AgentChat logs",
+  "license": "MIT",
+  "scripts": {
+    "summary": "node src/summary.js",
+    "post": "node src/post.js"
+  }
+}
